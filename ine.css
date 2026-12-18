@@ -1,3 +1,7 @@
 .cs{
     box-decoration-break: clone;
 }
+
+body {
+    background-color: blue;
+}
